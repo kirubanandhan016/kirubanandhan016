@@ -87,9 +87,18 @@ A task-management API demonstrating authentication and per-user resource isolati
 
 ---
 
+### 5. [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project)
+A relational e-commerce dataset and SQL analytics project covering customers, products, orders, and order items.
+
+- Primary and foreign keys, uniqueness and check constraints.
+- Joins, aggregations, CTEs, CASE expressions, and window functions.
+- Customer spending, product sales, category performance, and inventory analysis.
+- Indexes for common filters and relationship lookups.
+
+**Tech:** SQL · SQLite · Relational Database Design
+
 ## SQL & Problem Solving
 
-- [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) — SQL schema and analytical queries.
 - [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL reporting and aggregation.
 - [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions) — data structures and algorithm practice.
 
