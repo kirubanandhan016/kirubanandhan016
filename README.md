@@ -49,7 +49,7 @@ A modular employee-management backend covering core HR workflows.
 ### 2. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventoryx-fastapi)
 
 **Render deployment URL:** [API](https://inventoryx-api-zzck.onrender.com) · [Swagger UI](https://inventoryx-api-zzck.onrender.com/docs) · [Health endpoint](https://inventoryx-api-zzck.onrender.com/health)  
-<sub>Render reports the service deployment as live, but the public HTTP endpoints were not independently verified in this audit. The free instance may sleep when idle; it uses SQLite with ephemeral storage. Do not submit sensitive or important data.</sub>
+<sub>The repository now defines a dedicated managed PostgreSQL database in its Render Blueprint. That Blueprint change has not yet been successfully provisioned in Render, so the existing live service still uses its previous SQLite configuration and ephemeral storage. Public endpoints were not independently verified in this audit; do not submit sensitive or important data.</sub>
 A layered API for products, categories, stock adjustments, orders, and inventory transaction history.
 
 - JWT bearer authentication, password hashing, and Admin/Staff/Customer RBAC with admin-only catalog deletion.
