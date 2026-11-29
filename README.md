@@ -52,7 +52,7 @@ A modular employee-management backend covering core HR workflows.
 <sub>Render reports the service deployment as live, but the public HTTP endpoints were not independently verified in this audit. The free instance may sleep when idle; it uses SQLite with ephemeral storage. Do not submit sensitive or important data.</sub>
 A layered API for products, categories, stock adjustments, orders, and inventory transaction history.
 
-- JWT bearer authentication and password hashing.
+- JWT bearer authentication, password hashing, and Admin/Staff/Customer RBAC with admin-only catalog deletion.
 - SQLAlchemy ORM with versioned Alembic migrations.
 - Service and repository layers for business logic and data access.
 - Order cancellation workflow with row locking on databases that support it.
