@@ -44,6 +44,8 @@ A modular employee-management backend covering core HR workflows.
 
 **Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Redis · Celery · Docker · Pytest
 
+[![EEMS CI](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/actions/workflows/ci.yml/badge.svg)](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/actions/workflows/ci.yml)
+
 ### 2. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventoryx-fastapi)
 
 **Live demo:** [API](https://inventoryx-api-zzck.onrender.com) · [Swagger UI](https://inventoryx-api-zzck.onrender.com/docs) · [Health check](https://inventoryx-api-zzck.onrender.com/health)  
@@ -96,6 +98,8 @@ A relational e-commerce dataset and SQL analytics project covering customers, pr
 - Indexes for common filters and relationship lookups.
 
 **Tech:** SQL · SQLite · Relational Database Design
+
+[![E-Commerce SQL checks](https://github.com/kirubanandhan016/ecommerce-sql-project/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/ecommerce-sql-project/actions/workflows/tests.yml)
 
 ## SQL & Problem Solving
 
