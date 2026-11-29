@@ -1,168 +1,272 @@
-<!-- Profile README | kirubanandhan016 -->
+<!-- ===================================================== -->
+<!--       KIRUBANANDHAN - CYBERPUNK GITHUB PROFILE       -->
+<!--                  BLUE + BLACK THEME                  -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0B1020,45:172554,100:164E63&text=KIRUBANANDHAN%20V&fontColor=F8FAFC&fontSize=52&fontAlignY=40&desc=PYTHON%20BACKEND%20DEVELOPER%20%7C%20FASTAPI%20%7C%20POSTGRESQL&descAlignY=62&descSize=15" width="100%" alt="Kirubanandhan V — Python Backend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3D91,100:00BFFF&height=220&section=header&text=KIRUBANANDHAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20BACKEND%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
-  <h3>Python Backend Developer | FastAPI | PostgreSQL</h3>
-  <p><b>Building reliable APIs, practical backend systems, and maintainable applications.</b></p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=3000&pause=900&color=00BFFF&center=true&vCenter=true&width=700&lines=Python+Backend+Developer;FastAPI+%7C+REST+API+Developer;SQL+%7C+Database+Engineering;Building+Real+World+Applications;Turning+Ideas+Into+Backend+Solutions" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=22D3EE&center=true&vCenter=true&width=650&lines=Developing+RESTful+APIs+with+FastAPI;Working+with+PostgreSQL+and+SQLAlchemy;Learning+backend+architecture%2C+testing+and+deployment" alt="Backend developer introduction" />
+<br/>
 
-  <br/>
+<a href="https://github.com/kirubanandhan016">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00BFFF"/>
+</a>
+<a href="https://linkedin.com/in/kirubanandhan-v-98bb83443">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00BFFF"/>
+</a>
+<a href="https://www.instagram.com/kiruba__.16/">
+<img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=00BFFF"/>
+</a>
+<a href="mailto:kirubanandhan016@gmail.com">
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00BFFF"/>
+</a>
 
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/OPEN_TO_WORK-Junior_Backend_Roles-16A34A?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work" /></a>
-  <br/><br/>
-  <a href="https://github.com/kirubanandhan016"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://kirubanandhan016.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=kirubanandhan016&style=flat&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00BFFF?style=for-the-badge&logo=target&logoColor=black"/>
+<img src="https://img.shields.io/badge/ROLE-PYTHON%20BACKEND-0B3D91?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LOCATION-INDIA-000000?style=for-the-badge&logo=googlemaps&logoColor=00BFFF"/>
 
 </div>
 
 ---
 
-## About Me
+## `01` // ABOUT ME
 
-I'm an aspiring **Python Backend Developer** focused on designing and building maintainable backend applications. My project work includes REST APIs, relational databases, authentication, role-based access, automated testing, and containerized development.
+```python
+class BackendDeveloper:
 
-- **Currently seeking:** Entry-level Python Backend Developer, Junior Python Developer, FastAPI Developer, and Associate Software Engineer roles
-- **Preferred locations:** Bengaluru · Chennai · India
-- **Backend interests:** REST API design, database modelling, authentication, authorization, and application architecture
-- **Engineering focus:** readable code, modular structure, validation, testing, and clear documentation
-- **Portfolio:** [kirubanandhan016.github.io](https://kirubanandhan016.github.io/)
-- **Resume:** [View resume](https://kirubanandhan016.github.io/resume.pdf)
+    def __init__(self):
+        self.name = "Kirubanandhan V"
+        self.role = "Python Backend Developer"
+        self.location = "India"
+        self.preferred_locations = ["Bengaluru", "Chennai"]
 
-## Technical Skills
+    @property
+    def interests(self):
+        return [
+            "Python Development",
+            "REST API Development",
+            "Database Design",
+            "Backend Architecture",
+            "Problem Solving"
+        ]
+
+    @property
+    def currently_learning(self):
+        return [
+            "Advanced Python",
+            "FastAPI",
+            "SQL Optimization",
+            "Docker",
+            "Backend System Design"
+        ]
+
+    def career_goal(self):
+        return "Build scalable and reliable backend applications"
+```
+
+- 🐍 Passionate about Python backend development.
+- ⚡ Interested in building RESTful APIs and backend systems.
+- 🗄️ Working with SQL and relational databases.
+- 🔐 Interested in authentication, authorization and application security.
+- 🚀 Building real-world software projects.
+- 💼 Actively seeking Python Backend Developer opportunities.
+
+---
+
+## `02` // TECH STACK
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp&theme=dark" />
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask&theme=dark" />
+</p>
+
+### Database Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux&theme=dark" />
+</p>
+
+### Additional Backend Skills
+
+<p>
+<img src="https://img.shields.io/badge/REST%20API-000000?style=for-the-badge&logo=fastapi&logoColor=00BFFF"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-000000?style=for-the-badge&logo=python&logoColor=00BFFF"/>
+<img src="https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=00BFFF"/>
+<img src="https://img.shields.io/badge/Pytest-000000?style=for-the-badge&logo=pytest&logoColor=00BFFF"/>
+</p>
+
+---
+
+## `03` // FEATURED PROJECTS
+
+### 01. Employee Management System
+
+**Enterprise-style employee management application**
+
+- Employee records and management workflows.
+- Backend API architecture.
+- Database integration.
+- Structured application development.
+
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/kirubanandhan016/employee-management-system)
+
+### 02. InventoryX
+
+**Inventory Management Backend Application**
+
+- Inventory management.
+- Order processing.
+- Database transactions.
+- Stock validation and consistency.
+- SQLAlchemy integration.
+
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/kirubanandhan016/inventoryx-fastapi)
+
+### 03. Job Portal API
+
+**Backend system for job seekers and employers**
+
+- Job listing management.
+- User authentication.
+- Role-based access control.
+- Job application workflows.
+
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=black)](REPLACE_WITH_JOB_PORTAL_REPOSITORY_URL)
+
+### 04. TaskFlow API
+
+**Task Management Backend Application**
+
+- Task CRUD operations.
+- User management.
+- Authentication and authorization.
+- Database operations.
+
+[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-00BFFF?style=for-the-badge&logo=github&logoColor=black)](REPLACE_WITH_TASKFLOW_REPOSITORY_URL)
+
+---
+
+## `04` // GITHUB ANALYTICS
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,redis,docker,git,github,linux&perline=9" alt="Python, FastAPI, PostgreSQL, MySQL, Redis, Docker, Git, GitHub, Linux" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=databricks&logoColor=white" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Alembic-Database_Migrations-6B7280?style=flat" alt="Alembic" />
-  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="Pytest" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kirubanandhan016&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirubanandhan016&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00BFFF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=kirubanandhan016&theme=tokyonight&hide_border=true&background=020617&ring=00BFFF&fire=0080FF&currStreakLabel=00BFFF"/>
+
 </div>
 
-| Area | Technologies |
-|---|---|
-| Programming & APIs | Python · FastAPI · REST APIs · Pydantic · Uvicorn |
-| Databases & ORM | PostgreSQL · MySQL · SQLite · SQLAlchemy · Alembic |
-| Security | JWT authentication · Password hashing · RBAC · Ownership checks |
-| Background processing | Redis · Celery |
-| Testing & delivery | Pytest · GitHub Actions · Docker · Docker Compose |
-| Developer tools | Git · GitHub · Linux · VS Code · Postman |
+---
 
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · Enterprise Employee Management System</h3>
-      <p>A modular employee-management backend covering core HR workflows and role-based access.</p>
-      <ul>
-        <li>Employee, department, attendance, leave, payroll, and performance modules</li>
-        <li>JWT authentication and RBAC</li>
-        <li>PostgreSQL, SQLAlchemy, and Alembic</li>
-        <li>Redis, Celery, Docker, and automated tests</li>
-      </ul>
-      <p><sub>Python · FastAPI · PostgreSQL · Redis · Celery</sub></p>
-      <a href="https://github.com/kirubanandhan016/Enterprise-Employee-Management-System">View repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · InventoryX</h3>
-      <p>Inventory and order management API for catalogue, stock, and order workflows.</p>
-      <ul>
-        <li>JWT authentication and role-based permissions</li>
-        <li>SQLAlchemy models and Alembic migrations</li>
-        <li>Inventory and order operations</li>
-        <li>Pytest suite and GitHub Actions workflow</li>
-      </ul>
-      <p><sub>Python · FastAPI · SQLAlchemy · Alembic · JWT</sub></p>
-      <a href="https://github.com/kirubanandhan016/inventoryx-fastapi">View repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Job Portal API</h3>
-      <p>Recruitment API for job listings and applications with role-aware access.</p>
-      <ul>
-        <li>Job seeker and employer workflows</li>
-        <li>Authentication and ownership checks</li>
-        <li>PostgreSQL, SQLAlchemy, and Alembic</li>
-        <li>Docker and automated workflow tests</li>
-      </ul>
-      <p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
-      <a href="https://github.com/kirubanandhan016/job-portal-api">View repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · TaskFlow API</h3>
-      <p>Task-management API demonstrating authenticated CRUD operations and per-user data access.</p>
-      <ul>
-        <li>User registration and login</li>
-        <li>Task CRUD and ownership checks</li>
-        <li>SQLAlchemy and database migrations</li>
-        <li>Docker and automated tests</li>
-      </ul>
-      <p><sub>Python · FastAPI · PostgreSQL · JWT · Docker</sub></p>
-      <a href="https://github.com/kirubanandhan016/taskflow-api">View repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>05 · E-Commerce SQL Analytics</h3>
-      <p>Relational e-commerce database project focused on schema design, integrity constraints, and business analysis using joins, aggregations, CTEs, and analytical queries.</p>
-      <p><sub>SQL · SQLite · Relational Database Design</sub></p>
-      <a href="https://github.com/kirubanandhan016/ecommerce-sql-project">View repository ↗</a>
-    </td>
-  </tr>
-</table>
-
-## More Projects & Practice
-
-- [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions) — data structures and algorithms practice.
-- [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) — FastAPI project.
-- [Student Performance Analysis SQL](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL reporting and analysis.
-- [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) — C programming and file handling.
-
-## GitHub Statistics
+## `05` // CONTRIBUTION GRAPH
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kirubanandhan016&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirubanandhan016&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=kirubanandhan016&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
+
 </div>
 
-## Contribution Activity
+---
+
+## `06` // CURRENT MISSION
+
+```text
+[ SYSTEM INITIALIZED ]
+
+> Learning advanced Python
+> Building backend applications
+> Improving SQL and database skills
+> Developing REST APIs
+> Exploring Docker and deployment
+> Practicing backend system design
+
+[ CAREER OBJECTIVE ]
+
+> Python Backend Developer
+> Open to opportunities
+> Ready to learn and contribute
+
+[ STATUS: OPEN TO WORK ]
+```
+
+---
+
+## `07` // EDUCATION & EXPERIENCE
+
+**Education**
+
+Bachelor of Engineering – Electronics and Communication Engineering
+
+- Anna University, Tamil Nadu
+- Graduation: August 2026
+- CGPA: 7.14 / 10
+
+**Professional Experience**
+
+Embedded Trainee – Emerxte Information Technology
+
+- February 2026 – September 2026
+- Bengaluru, India
+- Practical exposure to embedded technology and engineering workflows.
+
+---
+
+## `08` // CONNECT WITH ME
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kirubanandhan016/kirubanandhan016/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+### LET'S BUILD SOMETHING GREAT TOGETHER
+
+<a href="mailto:kirubanandhan016@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-00BFFF?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
+
+<a href="https://linkedin.com/in/kirubanandhan-v-98bb83443">
+<img src="https://img.shields.io/badge/LINKEDIN-0B3D91?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/kirubanandhan016">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00BFFF"/>
+</a>
+
+<a href="https://www.instagram.com/kiruba__.16/">
+<img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=00BFFF"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=kirubanandhan016&label=PROFILE%20VISITORS&color=00BFFF&style=for-the-badge"/>
+
+<br/><br/>
+
+### `CODE. BUILD. DEBUG. REPEAT.`
+
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:0B3D91,100:020617&height=120&section=footer"/>
+
 </div>
 
-## Education
-
-**B.E. — Electronics and Communication Engineering**  
-IFET College of Engineering, Villupuram · Anna University · 2022–2026  
-CGPA: 7.14 / 10
-
-## Currently Learning
-
-- Advanced Python, object-oriented programming, and data structures & algorithms
-- PostgreSQL query optimisation, transactions, and indexing
-- FastAPI architecture, authentication, and authorization
-- Integration testing, Docker, CI/CD, and deployment practices
-
-## Let's Connect
-
-<div align="center">
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-  <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://kirubanandhan016.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <br/><br/>
-  <sub>Thanks for visiting my profile. Feel free to explore my projects and connect.</sub>
-</div>
-
-<!-- End profile README -->
+<!-- END OF PROFILE README -->
