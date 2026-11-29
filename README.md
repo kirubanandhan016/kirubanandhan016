@@ -68,7 +68,7 @@ A recruitment backend for job seekers, employer-managed job listings, and applic
 - Job-seeker registration and login.
 - Employer role checks and resource-ownership authorization.
 - Job search filters and application status workflows.
-- PostgreSQL persistence, SQLAlchemy, and Docker Compose. (Alembic migrations are not implemented yet.)
+- PostgreSQL persistence, SQLAlchemy, versioned Alembic migrations, and Docker Compose.
 - Pytest security and workflow tests with GitHub Actions checks.
 
 **Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Docker · JWT · Pytest
