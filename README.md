@@ -1,16 +1,14 @@
-# Kirubanandhan V
+# Hi, I'm Kirubanandhan V 👋
 
-### Python Backend Developer | FastAPI | PostgreSQL | REST APIs
+### Aspiring Python Backend Developer | FastAPI | SQL | PostgreSQL
 
-I build backend applications and REST APIs using **Python, FastAPI, SQLAlchemy, and relational databases**. My portfolio focuses on authentication, authorization, data modelling, business workflows, API testing, and maintainable backend architecture.
+I build backend applications and REST APIs with **Python, FastAPI, SQLAlchemy, and relational databases**. My projects focus on authentication, authorization, database design, business workflows, automated testing, and maintainable API architecture.
 
-**Currently seeking:** Fresher / Entry-Level Python Backend Developer, Junior Python Developer, and FastAPI Developer opportunities in India and remote teams.
+**Currently seeking:** Entry-Level Python Backend Developer, Junior Python Developer, FastAPI Developer, and Associate Software Engineer opportunities in India.
 
-<p>
-  <a href="https://github.com/kirubanandhan016"><img src="https://img.shields.io/badge/GitHub-kirubanandhan016-181717?logo=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin" alt="LinkedIn"></a>
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-kirubanandhan016-181717?logo=github)](https://github.com/kirubanandhan016)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:kirubanandhan016@gmail.com)
 
 | | |
 |---|---|
@@ -18,77 +16,69 @@ I build backend applications and REST APIs using **Python, FastAPI, SQLAlchemy, 
 | **Resume** | [View resume (PDF)](https://kirubanandhan016.github.io/resume.pdf) |
 | **LinkedIn** | [Kirubanandhan V](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/) |
 | **Email** | [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com) |
-| **Location** | Tamil Nadu, India · Open to suitable remote opportunities |
 
 ---
 
 ## Technical Skills
 
-### Demonstrated in portfolio projects
-
-| Area | Technologies / concepts |
+| Category | Skills |
 |---|---|
 | Programming | Python, SQL, C, C++ |
-| Backend development | FastAPI, REST API design, Pydantic, OpenAPI |
-| Database | PostgreSQL configuration and CI checks, SQLite, relational modelling, joins, indexes |
-| ORM & migrations | SQLAlchemy ORM, Alembic migrations in InventoryX, Job Portal API, and TaskFlow API |
-| Authentication & authorization | JWT bearer authentication, password hashing, role checks, resource ownership |
-| Testing & automation | pytest, API tests, GitHub Actions |
-| Containers & CI/CD | Docker, Docker Compose, GitHub Actions, PostgreSQL-backed CI checks |
-| Developer tools | Git, GitHub, Linux, VS Code |
-
-### Currently strengthening
-
-Deeper PostgreSQL concurrency and integration testing, production deployment and observability, and data structures and algorithms.
-
----
+| Backend | FastAPI, REST API design, Pydantic, OpenAPI, Uvicorn |
+| Databases | PostgreSQL, SQLite, relational modelling, joins, indexes |
+| ORM & migrations | SQLAlchemy, Alembic |
+| Security | JWT authentication, password hashing, role-based access, resource ownership |
+| Testing | pytest, API testing, integration checks |
+| DevOps & tools | Docker, Docker Compose, Git, GitHub Actions, Linux, VS Code |
 
 ## Featured Backend Projects
 
-### 1. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventoryx-fastapi)
+### 1. [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System)
+A modular employee-management backend covering core HR workflows.
 
-A layered FastAPI backend for product and category management, stock adjustments, order placement and cancellation, and inventory transaction history.
+- Employee, department, attendance, leave, payroll, and performance workflows.
+- JWT authentication, refresh-token handling, and role-based access control.
+- Background processing with Celery and Redis.
+- PostgreSQL, SQLAlchemy 2.0, Alembic, Docker, and automated tests.
+- AWS deployment infrastructure is documented in the repository; verify deployment status before treating it as a live application.
 
-- JWT bearer authentication and salted password hashing.
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Redis · Celery · Docker · Pytest
+
+### 2. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventoryx-fastapi)
+A layered API for products, categories, stock adjustments, orders, and inventory transaction history.
+
+- JWT bearer authentication and password hashing.
 - SQLAlchemy ORM with versioned Alembic migrations.
 - Service and repository layers for business logic and data access.
-- Order workflows with row locking for cancellation safety on databases that support it.
+- Order cancellation workflow with row locking on databases that support it.
 - Pytest suite and GitHub Actions checks, including PostgreSQL migration verification.
 
-**Stack:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · JWT · pytest
+**Tech:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · JWT · Pytest
 
 [![InventoryX CI](https://github.com/kirubanandhan016/inventoryx-fastapi/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/inventoryx-fastapi/actions/workflows/tests.yml)
 
-### 2. [Job Portal API — Recruitment Management](https://github.com/kirubanandhan016/job-portal-api)
+### 3. [Job Portal API](https://github.com/kirubanandhan016/job-portal-api)
+A recruitment backend for job seekers, employer-managed job listings, and applications.
 
-A recruitment backend for job seekers, employer-managed job listings, and application workflows.
-
-- Job-seeker registration and token-based login.
+- Job-seeker registration and login.
 - Employer role checks and resource-ownership authorization.
-- Job search filters and application management.
-- PostgreSQL persistence with SQLAlchemy.
-- Automated security tests and GitHub Actions PostgreSQL schema checks.
+- Job search filters and application status workflows.
+- PostgreSQL persistence, SQLAlchemy, Alembic, and Docker Compose.
+- Pytest security and workflow tests with GitHub Actions checks.
 
-- Versioned Alembic schema migrations, Docker Compose with PostgreSQL, and Docker image build verification in GitHub Actions.
-- Pytest security and workflow tests, including PostgreSQL-backed CI checks.
-
-**Stack:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · Docker · Pydantic · JWT · Argon2 · pytest
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · JWT · Pytest
 
 [![Job Portal CI](https://github.com/kirubanandhan016/job-portal-api/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/job-portal-api/actions/workflows/tests.yml)
 
-### 3. [TaskFlow API — User-Scoped Task Management](https://github.com/kirubanandhan016/taskflow-api)
-
-A task-management REST API demonstrating authentication and per-user resource isolation.
+### 4. [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api)
+A task-management API demonstrating authentication and per-user resource isolation.
 
 - Registration, login, and protected task CRUD endpoints.
-- SQLAlchemy persistence with SQLite as the local default and PostgreSQL configuration support.
-- Pydantic validation and structured HTTP errors.
-- Automated tests and GitHub Actions checks, including a PostgreSQL schema/startup check.
+- User-scoped task access and ownership checks.
+- SQLAlchemy, Pydantic validation, and structured HTTP errors.
+- Alembic migrations, Docker Compose PostgreSQL setup, and automated tests.
 
-- Versioned Alembic migrations and Docker Compose PostgreSQL setup.
-- PostgreSQL-backed test execution and migration verification in GitHub Actions.
-
-**Stack:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · Docker · JWT · Pydantic · pytest
+**Tech:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · SQLite · Docker · JWT · Pytest
 
 [![TaskFlow CI](https://github.com/kirubanandhan016/taskflow-api/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/taskflow-api/actions/workflows/tests.yml)
 
@@ -96,25 +86,17 @@ A task-management REST API demonstrating authentication and per-user resource is
 
 ## SQL & Problem Solving
 
-- [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) — relational schema design, joins, CTEs, window functions, and sales analytics.
-- [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL reporting, aggregation, and analytical queries.
+- [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) — SQL schema and analytical queries.
+- [Student Performance Analysis](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL reporting and aggregation.
 - [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions) — data structures and algorithm practice.
 
 ## Additional Projects
 
-- [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) — introductory FastAPI project covering GET endpoints, filtering, validation, and pytest.
-- [Python Student Management System](https://github.com/kirubanandhan016/python-student-management-system) — Python programming practice.
-- [Bank Management System](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility) — Python programming and application logic.
-- [MP3 Tag Reader](https://github.com/kirubanandhan016/Mp3_Tag_Reader) — C, binary file handling, and ID3 metadata.
+- [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) — introductory FastAPI endpoints, filtering, validation, and pytest.
+- [Python Student Management System](https://github.com/kirubanandhan016/python-student-management-system).
+- [Bank Management System](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility).
+- [MP3 Tag Reader](https://github.com/kirubanandhan016/Mp3_Tag_Reader) — C and ID3 metadata handling.
 - [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) — C, modular programming, and file handling.
-
-## Current Learning Focus
-
-- Improving PostgreSQL integration and concurrency testing.
-- Practising production deployment, observability, and secure configuration.
-- Strengthening Python, SQL, OOP, and data structures and algorithms.
-- Practising Python, SQL, OOP, and data structures and algorithms.
-- Strengthening API security, observability, and production readiness.
 
 ## Education
 
@@ -122,13 +104,20 @@ A task-management REST API demonstrating authentication and per-user resource is
 IFET College of Engineering, Villupuram · Anna University · 2022–2026  
 CGPA: 7.14 / 10
 
-## What I Bring
+## Current Focus
 
-- Hands-on practice building multiple FastAPI services.
-- Understanding of REST endpoints, authentication, authorization, and relational data.
-- Experience writing automated API tests and configuring GitHub Actions.
-- A willingness to learn through code reviews, debugging, and practical engineering work.
+- Strengthening Python fundamentals, OOP, SQL, and data structures and algorithms.
+- Improving PostgreSQL integration testing and database concurrency knowledge.
+- Practising secure API development, deployment, and observability.
+
+## Contact
+
+I am open to entry-level backend opportunities and opportunities to learn from experienced engineering teams.
+
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
+- **Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)
+- **Portfolio:** [kirubanandhan016.github.io](https://kirubanandhan016.github.io/)
 
 ---
 
-**Open to entry-level Python Backend Developer opportunities.** Please explore the repositories for implementation details, setup instructions, API documentation, and tests.
+*Please explore the repositories for source code, setup instructions, API documentation, and tests.*
