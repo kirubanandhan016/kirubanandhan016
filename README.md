@@ -45,6 +45,9 @@ A modular employee-management backend covering core HR workflows.
 **Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Redis · Celery · Docker · Pytest
 
 ### 2. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventoryx-fastapi)
+
+**Live demo:** [API](https://inventoryx-api-zzck.onrender.com) · [Swagger UI](https://inventoryx-api-zzck.onrender.com/docs) · [Health check](https://inventoryx-api-zzck.onrender.com/health)  
+<sub>Free Render instance may sleep when idle; demo uses SQLite with ephemeral storage. Do not submit sensitive or important data.</sub>
 A layered API for products, categories, stock adjustments, orders, and inventory transaction history.
 
 - JWT bearer authentication and password hashing.
