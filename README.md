@@ -66,7 +66,7 @@ A recruitment backend for job seekers, employer-managed job listings, and applic
 - PostgreSQL persistence, SQLAlchemy, and Docker Compose. (Alembic migrations are not implemented yet.)
 - Pytest security and workflow tests with GitHub Actions checks.
 
-**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Docker · JWT · Pytest
+**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · Docker · JWT · Pytest
 
 [![Job Portal CI](https://github.com/kirubanandhan016/job-portal-api/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/job-portal-api/actions/workflows/tests.yml)
 
