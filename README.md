@@ -16,6 +16,7 @@
   <a href="https://github.com/kirubanandhan016"><img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-0B1B3A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://kirubanandhan016.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio" /></a>
   <br/><br/>
   <img src="https://komarev.com/ghpvc/?username=kirubanandhan016&style=flat-square&color=0284C7&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -132,6 +133,10 @@ I'm an aspiring **Python Backend Developer** interested in building maintainable
 - Improving SQL, PostgreSQL queries, joins, indexing, and transactions
 - Building clean FastAPI applications with authentication and authorization
 - Practising automated testing, Docker, CI workflows, and deployment fundamentals
+
+## 🌐 Portfolio
+
+Explore the [Python Backend Developer portfolio](https://kirubanandhan016.github.io/) for a concise project overview and links to the source repositories. Deployment guides are available in the EEMS repository for [Render](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/render/README.md) and [Railway](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/railway/README.md). These are deployment guides, not claims that EEMS is already live.
 
 ## 🤝 Connect With Me
 
