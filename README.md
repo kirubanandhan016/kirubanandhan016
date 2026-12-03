@@ -42,6 +42,8 @@ I'm an aspiring **Python Backend Developer** interested in building maintainable
   <img src="https://img.shields.io/badge/Alembic-0B1B3A?style=flat&logoColor=38BDF8" alt="Alembic" />
   <img src="https://img.shields.io/badge/Pytest-0B1B3A?style=flat&logo=pytest&logoColor=38BDF8" alt="Pytest" />
   <img src="https://img.shields.io/badge/GitHub_Actions-0B1B3A?style=flat&logo=githubactions&logoColor=38BDF8" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Render-0B1B3A?style=flat&logo=render&logoColor=38BDF8" alt="Render" />
+  <img src="https://img.shields.io/badge/Railway-0B1B3A?style=flat&logo=railway&logoColor=38BDF8" alt="Railway" />
 </div>
 
 | Area | Technologies |
@@ -49,7 +51,7 @@ I'm an aspiring **Python Backend Developer** interested in building maintainable
 | Programming & API development | Python · FastAPI · REST APIs · Pydantic · Uvicorn |
 | Databases & ORM | PostgreSQL · MySQL · SQLite · SQLAlchemy · Alembic |
 | Authentication & security | JWT · Password hashing · Role-based access control |
-| Testing & delivery | Pytest · GitHub Actions · Docker · Docker Compose |
+| Testing & delivery | Pytest · GitHub Actions · Docker · Docker Compose |\n| Deployment platforms | Render · Railway · AWS (deployment guides / infrastructure configuration) |
 | Developer tools | Git · GitHub · Linux · VS Code · Postman |
 
 ## 🚀 Featured Backend Projects
