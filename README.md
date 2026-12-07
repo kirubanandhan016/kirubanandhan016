@@ -1,151 +1,89 @@
-<!-- Cyberpunk Neon Profile README | kirubanandhan016 -->
+# Kirubanandhan V — Python Backend Developer
 
-<div align="center">
+**B.E. Electronics and Communication Engineering (2026) | IFET College of Engineering**
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:020617,45:0B1B3A,100:075985&text=KIRUBANANDHAN%20V&fontColor=E0F2FE&fontSize=54&fontAlignY=39&desc=PYTHON%20BACKEND%20DEVELOPER%20%7C%20FASTAPI%20%7C%20SQL&descAlignY=61&descSize=16" width="100%" alt="Kirubanandhan V — Python Backend Developer" />
+I build backend applications and REST APIs using Python and FastAPI, with hands-on project work in SQL, relational database design, SQLAlchemy, Alembic, JWT authentication, Pydantic validation, and pytest.
 
-  <h3>⚡ Python Backend Developer | FastAPI | PostgreSQL</h3>
-  <p><b>Building practical REST APIs and backend applications with Python.</b></p>
+- **Target roles:** Python Developer · Junior Backend Developer · Associate Software Engineer
+- **Preferred locations:** Bengaluru · Chennai · Remote India
+- **Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)
+- **LinkedIn:** [Kirubanandhan V](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
+- **Portfolio:** [kirubanandhan016.github.io](https://kirubanandhan016.github.io/)
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=Python+%7C+FastAPI+%7C+SQL;REST+API+Development+%7C+PostgreSQL;Authentication+%7C+Testing+%7C+Docker;Open+to+Entry-Level+Backend+Opportunities" alt="Backend developer skills animation" />
-
-  <br/>
-
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/OPEN_TO_WORK-ENTRY_LEVEL_BACKEND-0EA5E9?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to entry-level backend opportunities" /></a>
-  <br/><br/>
-  <a href="https://github.com/kirubanandhan016"><img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-0B1B3A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-  <a href="https://kirubanandhan016.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1B3A?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio" /></a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=kirubanandhan016&style=flat-square&color=0284C7&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm an aspiring **Python Backend Developer** interested in building maintainable backend applications and REST APIs. My portfolio projects cover API development, relational databases, authentication, authorization, testing, and containerized development.
-
-- 🎯 **Seeking:** Entry-Level Python Backend Developer, Junior Python Developer, FastAPI Developer, and Associate Software Engineer roles
-- 📍 **Preferred locations:** Bengaluru · Chennai · India
-- 🧩 **Focus areas:** REST API design, database modelling, authentication, authorization, and backend architecture
-- 🛠️ **Engineering habits:** modular code, input validation, automated tests, version control, and clear documentation
-- 🎓 **Education:** B.E. in Electronics and Communication Engineering — IFET College of Engineering, Villupuram (2022–2026)
-
-## ⚙️ Technical Skills
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,sqlite,docker,git,github,linux&perline=9" alt="Python, FastAPI, PostgreSQL, MySQL, SQLite, Docker, Git, GitHub, Linux" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-0B1B3A?style=flat&logo=databricks&logoColor=38BDF8" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Alembic-0B1B3A?style=flat&logoColor=38BDF8" alt="Alembic" />
-  <img src="https://img.shields.io/badge/Pytest-0B1B3A?style=flat&logo=pytest&logoColor=38BDF8" alt="Pytest" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0B1B3A?style=flat&logo=githubactions&logoColor=38BDF8" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Render-0B1B3A?style=flat&logo=render&logoColor=38BDF8" alt="Render" />
-  <img src="https://img.shields.io/badge/Railway-0B1B3A?style=flat&logo=railway&logoColor=38BDF8" alt="Railway" />
-</div>
+## Technical skills
 
 | Area | Technologies |
 |---|---|
-| Programming & API development | Python · FastAPI · REST APIs · Pydantic · Uvicorn |
-| Databases & ORM | PostgreSQL · MySQL · SQLite · SQLAlchemy · Alembic |
-| Authentication & security | JWT · Password hashing · Role-based access control |
-| Testing & delivery | Pytest · GitHub Actions · Docker · Docker Compose |\n| Deployment platforms | Render · Railway · AWS (deployment guides / infrastructure configuration) |
-| Developer tools | Git · GitHub · Linux · VS Code · Postman |
+| Programming | Python, SQL, C |
+| Backend | FastAPI, REST API development, Pydantic, Uvicorn |
+| Databases | SQLite, PostgreSQL, MySQL |
+| ORM & migrations | SQLAlchemy 2.0, Alembic |
+| Authentication | JWT, password hashing, role-based authorization |
+| Testing & tools | pytest, Git, GitHub, Postman |
+| Development workflow | Docker, Docker Compose, GitHub Actions |
 
-## 🚀 Featured Backend Projects
+## Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · Enterprise Employee Management System</h3>
-      <p>Modular employee-management backend covering HR workflows and role-based access.</p>
-      <ul>
-        <li>Employee, department, attendance, leave, payroll, and performance modules</li>
-        <li>JWT authentication and role-based permissions</li>
-        <li>PostgreSQL, SQLAlchemy, and Alembic</li>
-        <li>Redis, Celery, Docker, and automated tests</li>
-      </ul>
-      <p><sub>Python · FastAPI · PostgreSQL · Redis · Celery</sub></p>
-      <a href="https://github.com/kirubanandhan016/Enterprise-Employee-Management-System">View repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · InventoryX API</h3>
-      <p>Inventory and order management API for catalogue, stock, and order workflows.</p>
-      <ul>
-        <li>JWT authentication and customer/staff/admin permissions</li>
-        <li>Product and category management, stock adjustments, and order operations</li>
-        <li>SQLAlchemy, Alembic, and database integrity constraints</li>
-        <li>Pytest suite and GitHub Actions checks</li>
-      </ul>
-      <p><sub>Python · FastAPI · SQLAlchemy · Alembic · JWT</sub></p>
-      <a href="https://github.com/kirubanandhan016/inventory-management-api">View repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Job Portal API</h3>
-      <p>Recruitment backend for job listings, job seekers, employers, and applications.</p>
-      <ul>
-        <li>Job search and application workflows</li>
-        <li>Role and resource-ownership checks</li>
-        <li>PostgreSQL persistence through SQLAlchemy</li>
-        <li>FastAPI-served static web interface</li>
-      </ul>
-      <p><sub>Python · FastAPI · PostgreSQL · SQLAlchemy</sub></p>
-      <a href="https://github.com/kirubanandhan016/job-portal-backend">View repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · TaskFlow API</h3>
-      <p>Task-management API demonstrating authenticated CRUD operations and per-user data access.</p>
-      <ul>
-        <li>User registration and JWT login</li>
-        <li>Task CRUD with ownership checks</li>
-        <li>SQLAlchemy with SQLite and PostgreSQL configuration</li>
-        <li>Pytest and Docker Compose support</li>
-      </ul>
-      <p><sub>Python · FastAPI · SQLAlchemy · JWT · Pytest</sub></p>
-      <a href="https://github.com/kirubanandhan016/taskflow-api">View repository ↗</a>
-    </td>
-  </tr>
-</table>
+These first three projects match the projects highlighted in my fresher resume.
 
-## 🧪 More Projects
+### 1. InventoryX — Inventory & Order Management API
+[Repository](https://github.com/kirubanandhan016/inventory-management-api)
 
-- [Student Management API](https://github.com/kirubanandhan016/Student-Management-API) — introductory FastAPI project using in-memory sample records, filtering, and summary endpoints.
-- [NeetCode Submissions](https://github.com/kirubanandhan016/neetcode-submissions) — data structures and algorithms practice.
+A Python and FastAPI REST API for product and category management, inventory adjustments, order placement/cancellation, and stock transaction history.
+
+**Stack:** Python · FastAPI · SQLAlchemy · Alembic · SQLite/PostgreSQL · JWT · pytest
+
+- Implemented authenticated API workflows and role-based permissions.
+- Used relational models, database constraints, and versioned migrations.
+- Added tests for authentication, catalog operations, inventory, and orders.
+- Includes Docker Compose and GitHub Actions workflows.
+
+### 2. E-Commerce Database Management System
+[Repository](https://github.com/kirubanandhan016/ecommerce-sql-project)
+
+A relational SQL project covering customers, products, orders, and order items.
+
+**Stack:** SQL · SQLite
+
+- Designed a four-table relational schema with keys and integrity constraints.
+- Practised joins, aggregation, subqueries, CTEs, and window functions.
+- Added indexes and automated database checks.
+
+### 3. Student Management REST API
+[Repository](https://github.com/kirubanandhan016/Student-Management-API)
+
+An introductory FastAPI project for listing, filtering, searching, and summarizing sample student records.
+
+**Stack:** Python · FastAPI · pytest
+
+- Built GET endpoints with path and query parameters.
+- Added input validation and HTTP 404 handling.
+- Uses in-memory sample data; persistent database CRUD is not implemented.
+
+## Additional backend projects
+
+- [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api) — JWT-protected task CRUD with per-user resource ownership, SQLAlchemy, pytest, and Docker.
+- [Job Portal Backend](https://github.com/kirubanandhan016/job-portal-backend) — job listings and applications with job-seeker/employer roles, ownership checks, PostgreSQL, and FastAPI.
+- [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System) — modular FastAPI project covering employee and HR workflows, RBAC, PostgreSQL, Redis, Celery, Docker, and CI.
+- [Student Performance Analysis SQL](https://github.com/kirubanandhan016/student-performance-analysis-sql) — SQL schema and analytical query practice.
 - [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) — C programming and file handling.
+- [Bank Management System with Loan Facility](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility) — educational Python console application.
 
-## 📊 GitHub Statistics
+## Engineering practices
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kirubanandhan016&show_icons=true&hide_border=true&rank_icon=github&bg_color=020617&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirubanandhan016&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=kirubanandhan016&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
-</div>
+- REST endpoint design, validation, and HTTP error handling
+- Relational data modelling, constraints, and SQL queries
+- Authentication, authorization, and resource ownership checks
+- Automated tests and continuous integration
+- Environment-based configuration and secret handling
+- Docker-based local development
 
-## 📚 Current Learning Focus
+## Currently improving
 
-- Strengthening Python fundamentals, OOP, and problem-solving
-- Improving SQL, PostgreSQL queries, joins, indexing, and transactions
-- Building clean FastAPI applications with authentication and authorization
-- Practising automated testing, Docker, CI workflows, and deployment fundamentals
+Python problem-solving, PostgreSQL, API testing, application architecture, and deployment fundamentals.
 
-## 🌐 Portfolio
+## Contact
 
-Explore the [Python Backend Developer portfolio](https://kirubanandhan016.github.io/) for a concise project overview and links to the source repositories. Deployment guides are available in the EEMS repository for [Render](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/render/README.md) and [Railway](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System/blob/main/deploy/railway/README.md). These are deployment guides, not claims that EEMS is already live.
+I am open to entry-level Python/backend development roles and paid internships where I can contribute to API development and continue growing as a software engineer.
 
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="mailto:kirubanandhan016@gmail.com"><img src="https://img.shields.io/badge/Email-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/kirubanandhan-v-98bb83443/"><img src="https://img.shields.io/badge/LinkedIn-0B1B3A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="https://github.com/kirubanandhan016"><img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-  <br/><br/>
-  <sub>Thanks for visiting. Explore the repositories and feel free to connect about entry-level backend opportunities.</sub>
-</div>
-
-<!-- End profile README -->
+[Email me](mailto:kirubanandhan016@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/) · [Explore my portfolio](https://kirubanandhan016.github.io/)
