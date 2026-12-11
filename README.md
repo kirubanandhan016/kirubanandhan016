@@ -1,97 +1,133 @@
-# Kirubanandhan V — Python Backend Developer
+<div align="center">
 
-**B.E. Electronics and Communication Engineering (2026) | IFET College of Engineering**
+# Kirubanandhan V
 
-I develop backend applications and REST APIs using Python and FastAPI. My project work covers authentication, authorization, relational database design, SQLAlchemy, Alembic migrations, API testing, and containerized development.
+### Python Backend Developer
 
-- **Target roles:** Python Backend Developer · Junior Backend Developer · Associate Software Engineer
-- **Location preference:** Bengaluru · Chennai · Remote (India)
-- **Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)
-- **LinkedIn:** [Kirubanandhan V](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
-- **Portfolio:** [kirubanandhan016.github.io](https://kirubanandhan016.github.io/)
+**Building reliable APIs with Python, FastAPI and PostgreSQL.**
 
-## Technical Skills
+[![GitHub](https://img.shields.io/badge/GitHub-kirubanandhan016-181717?style=for-the-badge&logo=github)](https://github.com/kirubanandhan016)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirubanandhan016@gmail.com)
 
-| Area | Technologies |
+</div>
+
+---
+
+## About
+
+I am a 2026 B.E. Electronics and Communication Engineering graduate focused on Python backend development. I build REST APIs and backend applications, with project experience in authentication, database integration, API validation, testing, and containerized development.
+
+- **Role focus:** Python Backend Developer · Junior Backend Developer
+- **Core stack:** Python · FastAPI · PostgreSQL
+- **Also working with:** SQLAlchemy · Alembic · JWT · pytest · Docker
+- **Open to:** Entry-level opportunities and paid internships
+- **Preferred locations:** Bengaluru · Chennai · Remote (India)
+
+## Tech Stack
+
+| Category | Skills |
 |---|---|
-| Programming | Python, SQL, C |
-| Backend | FastAPI, REST APIs, Pydantic, Uvicorn |
-| Databases | PostgreSQL, SQLite, MySQL |
-| ORM & migrations | SQLAlchemy 2.0, Alembic |
-| Security | JWT authentication, password hashing, role-based access control |
-| Testing | pytest, HTTPX, API testing |
-| Tools & workflow | Git, GitHub, Postman, Docker, Docker Compose, GitHub Actions |
+| **Programming** | Python, SQL, C |
+| **Backend** | FastAPI, REST API design, Pydantic, Uvicorn |
+| **Databases** | PostgreSQL, SQLite, MySQL |
+| **ORM & migrations** | SQLAlchemy, Alembic |
+| **Authentication** | JWT, password hashing, role-based access control |
+| **Testing** | pytest, HTTPX, API testing |
+| **Tools** | Git, GitHub, Postman, Docker, Docker Compose |
+| **Automation** | GitHub Actions |
 
-## Featured Backend Projects
+## Featured Projects
 
-### 1. [InventoryX — Inventory & Order Management API](https://github.com/kirubanandhan016/inventory-management-api)
-A FastAPI backend for product and category management, stock adjustments, order workflows, and inventory transaction history.
+### 01 · InventoryX — Inventory & Order Management API
+[**View repository →**](https://github.com/kirubanandhan016/inventory-management-api)
 
-**Tech:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · JWT · pytest · Docker
+A backend API for product and category management, stock adjustments, order workflows, and inventory transaction history.
 
-- Implemented authenticated API workflows and role-based permissions.
-- Added inventory and order business logic with database constraints.
-- Used Alembic for version-controlled database migrations.
+**Stack:** Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · JWT · pytest · Docker
+
+- Built authenticated product, category, inventory, and order workflows.
+- Implemented role-based permissions and database constraints.
+- Managed schema changes with Alembic migrations.
 - Added automated tests and CI checks.
 
-### 2. [Job Portal Backend](https://github.com/kirubanandhan016/job-portal-backend)
-A recruitment management API for job listings and applications, with separate job-seeker and employer workflows.
+### 02 · Job Portal Backend
+[**View repository →**](https://github.com/kirubanandhan016/job-portal-backend)
 
-**Tech:** Python · FastAPI · PostgreSQL · SQLAlchemy · JWT · pytest
+A recruitment management API supporting job listings and applications with job-seeker and employer workflows.
+
+**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · JWT · pytest
 
 - Models job seeker, employer, job listing, and application workflows.
 - Applies authentication and ownership checks to protected operations.
-- Uses relational database persistence and API validation.
+- Uses relational database persistence and request validation.
 
-### 3. [Enterprise Employee Management System](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System)
-A modular employee and HR management backend with role-based access, background processing, and containerized services.
+### 03 · Enterprise Employee Management System
+[**View repository →**](https://github.com/kirubanandhan016/Enterprise-Employee-Management-System)
 
-**Tech:** Python · FastAPI · PostgreSQL · Redis · Celery · Docker · pytest
+A modular employee and HR management backend with role-based access and background task processing.
 
-- Organizes API, service, repository, and data-model layers.
+**Stack:** Python · FastAPI · PostgreSQL · Redis · Celery · Docker
+
+- Separates API, service, repository, and data-model layers.
 - Includes role-based access control and asynchronous task workflows.
-- Provides Docker Compose and automated CI workflows.
+- Provides containerized development and CI workflows.
 
-### 4. [TaskFlow API](https://github.com/kirubanandhan016/taskflow-api)
-A task management REST API with user registration, JWT authentication, and user-scoped task operations.
+### 04 · TaskFlow API
+[**View repository →**](https://github.com/kirubanandhan016/taskflow-api)
 
-**Tech:** Python · FastAPI · SQLAlchemy · SQLite/PostgreSQL · JWT · pytest · Docker
+A task management REST API with user registration, JWT authentication, and user-specific task operations.
+
+**Stack:** Python · FastAPI · SQLAlchemy · SQLite · PostgreSQL · JWT · pytest
 
 - Supports task creation, retrieval, updates, and deletion.
 - Enforces resource ownership for authenticated users.
 - Includes request validation and automated tests.
 
-### 5. [Employee Management System](https://github.com/kirubanandhan016/employee-management-system)
-An employee management application demonstrating backend-oriented data and workflow management.
+### 05 · Student Management API
+[**View repository →**](https://github.com/kirubanandhan016/Student-Management-API)
 
-### 6. [Student Management API](https://github.com/kirubanandhan016/Student-Management-API)
-An introductory FastAPI service for listing, filtering, searching, and summarizing sample student records.
+An introductory API for listing, filtering, searching, and summarizing sample student records.
 
-**Tech:** Python · FastAPI · pytest
+**Stack:** Python · FastAPI · pytest
 
-- Demonstrates REST GET endpoints, path/query parameters, and validation.
-- Uses in-memory sample data; persistent database CRUD is not part of this version.
+- Demonstrates REST GET endpoints, path and query parameters, and validation.
+- Uses in-memory sample data; database persistence and CRUD are not included in this version.
 
-## SQL & Programming Projects
+## Database & Programming Projects
 
-- [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) — relational schema design, constraints, joins, CTEs, window functions, indexes, and sales queries using SQLite.
-- [Student Performance Analysis — SQL](https://github.com/kirubanandhan016/student-performance-analysis-sql) — relational data modelling and analytical SQL queries for student performance and attendance.
-- [Bank Management System](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility) — educational Python console application demonstrating account and loan workflows.
-- [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) — C application using modular code, file handling, and input validation.
+| Project | Focus |
+|---|---|
+| [E-Commerce SQL Analytics](https://github.com/kirubanandhan016/ecommerce-sql-project) | Relational schema, joins, CTEs, window functions, indexes and sales queries |
+| [Student Performance Analysis — SQL](https://github.com/kirubanandhan016/student-performance-analysis-sql) | Relational data modelling and analytical SQL |
+| [Bank Management System](https://github.com/kirubanandhan016/Bank-Management-System-with-Loan-Facility) | Python console application and basic banking workflows |
+| [Address Book Management System](https://github.com/kirubanandhan016/address-book-management-system) | C programming, file handling and input validation |
 
-## Engineering Practices
+## Development Practices
 
-- Designing REST endpoints with request validation and clear HTTP responses
-- Modelling relational data with keys, constraints, and SQL queries
-- Implementing authentication, authorization, and resource ownership
-- Writing automated tests and using continuous integration
-- Managing configuration through environment variables and protecting secrets
-- Running services locally with Docker and Docker Compose
+- REST API design, request validation, and HTTP error handling
+- Relational database design, SQL queries, and schema migrations
+- Authentication, authorization, and resource ownership
+- Automated testing and continuous integration
+- Environment-based configuration and secret management
+- Docker-based local development
 
-## Career Objective
+## Education
 
-I am seeking an entry-level Python/backend development role or a paid internship where I can contribute to API development, database integration, testing, and maintainable software.
+**B.E. — Electronics and Communication Engineering**  
+IFET College of Engineering · 2026
 
-## Contact
+## Let’s Connect
 
-[Email](mailto:kirubanandhan016@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kirubanandhan-v-98bb83443/) · [Portfolio](https://kirubanandhan016.github.io/)
+I am looking for opportunities to contribute to backend development, API engineering, and database-driven applications while continuing to grow as a software engineer.
+
+- **Email:** [kirubanandhan016@gmail.com](mailto:kirubanandhan016@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kirubanandhan-v-98bb83443](https://www.linkedin.com/in/kirubanandhan-v-98bb83443)
+- **GitHub:** [github.com/kirubanandhan016](https://github.com/kirubanandhan016)
+- **Portfolio:** [kirubanandhan016.github.io](https://kirubanandhan016.github.io)
+
+<div align="center">
+
+*Thanks for visiting my profile.*
+
+</div>
