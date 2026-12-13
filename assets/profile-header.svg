@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kirubanandhan V — Python Backend Developer</title>
+  <desc id="desc">Dark navy and violet gradient banner with abstract backend and code-inspired visual elements.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#171b35"/>
+      <stop offset="1" stop-color="#25204a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#a5b4fc" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="80" r="120" fill="#7c3aed" opacity=".22" filter="url(#glow)"/>
+  <circle cx="870" cy="300" r="110" fill="#0ea5e9" opacity=".16" filter="url(#glow)"/>
+  <path d="M0 285 C240 220 340 360 590 285 S930 205 1200 270" fill="none" stroke="url(#accent)" stroke-opacity=".35" stroke-width="2"/>
+  <g transform="translate(800 86)" fill="none" stroke="url(#accent)" stroke-width="2">
+    <rect x="0" y="0" width="270" height="170" rx="18" stroke-opacity=".65"/>
+    <path d="M0 38H270" stroke-opacity=".4"/>
+    <circle cx="22" cy="19" r="4" fill="#fb7185" stroke="none"/>
+    <circle cx="40" cy="19" r="4" fill="#fbbf24" stroke="none"/>
+    <circle cx="58" cy="19" r="4" fill="#34d399" stroke="none"/>
+    <path d="M42 83l-18 18 18 18M76 119l18-18-18-18M119 125l20-48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M166 83h72M166 102h52M166 121h64" stroke-opacity=".55" stroke-linecap="round"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="78" y="126" fill="#a5b4fc" font-size="18" font-weight="600" letter-spacing="5">PYTHON BACKEND DEVELOPER</text>
+    <text x="74" y="198" fill="#ffffff" font-size="58" font-weight="750" letter-spacing="-2">Kirubanandhan V</text>
+    <rect x="80" y="226" width="74" height="4" rx="2" fill="url(#accent)"/>
+    <text x="80" y="270" fill="#cbd5e1" font-size="21" font-weight="400">FastAPI  ·  PostgreSQL  ·  REST APIs</text>
+    <text x="80" y="310" fill="#94a3b8" font-size="14" letter-spacing="2">BUILDING • LEARNING • SHIPPING</text>
+  </g>
+</svg>
